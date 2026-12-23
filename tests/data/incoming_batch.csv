@@ -1,0 +1,16 @@
+applicant_id,age,gender,income,employment_years,credit_score,loan_amount,loan_term_months,open_loans,region,purpose,default
+90101,35,M,128300,6.8,823,466000,60,0,Central,education,0
+90102,40,M,125400,3.9,639,807000,48,2,south ,personal,0
+90103,22,M,24100,0,618,732000,24,2,South,vehicle,0
+90104,62,M,,12.0,847,59000,48,1,North,education,0
+90105,44,F,107300,5.9,740,464000,12,1,West,education,0
+90106,48,M,74600,5.4,683,466000,24,4,West,personal,0
+90107,36,F,29600,8.5,709,338000,60,1,South,business,1
+90108,210,F,136300,7.7,620,563000,24,1,Central,home,0
+90109,55,F,,11.7,676,200000,24,1,West,education,1
+90110,45,F,48100,7.6,651,688000,12,4,South,vehicle,0
+90111,33,M,148000,5.5,841,377000,12,0,  central ,medical,0
+90112,forty,F,87500,0.6,714,782000,24,2,North,education,0
+90113,31,F,117900,3.8,612,52000,12,1,East,business,1
+90114,40,M,73700,5.5,539,444000,24,0,North,home,1
+90115,58,F,124000,13.6,604,612000,36,3,East,vehicle,0
